@@ -1,0 +1,15 @@
+groups:
+  - name: credit
+    rules:
+      - alert: CreditF1Low
+        expr: credit_f1 < 0.75
+        for: 6s
+        labels: {severity: critical}
+        annotations:
+          summary: 'F1 = {{ $value | printf "%.4f" }} below 0.75'
+      - alert: CreditAgeDrift
+        expr: credit_age_drift == 1
+        for: 6s
+      - alert: CreditFairnessGap
+        expr: credit_fairness_failed == 1
+        for: 6s

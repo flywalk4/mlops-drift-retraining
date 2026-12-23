@@ -1,0 +1,8 @@
+.venv/
+.air/
+state/
+__pycache__/
+mlruns/
+logs/
+*.log
+.DS_Store
