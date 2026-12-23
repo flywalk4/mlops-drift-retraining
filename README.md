@@ -1,5 +1,9 @@
 # Мониторинг и переобучение кредитного скоринга
 
+**[Скачать презентацию с двумя встроенными роликами](https://raw.githubusercontent.com/flywalk4/mlops-drift-retraining/main/evidence/MLOps.pptx)**
+
+На слайде 5 показано срабатывание Prometheus, на слайде 7 — повторный запуск DAG. В режиме показа нажмите на видео. Для просмотра без PowerPoint скачайте [HTML-файл](https://raw.githubusercontent.com/flywalk4/mlops-drift-retraining/main/evidence/MLOps.html) и откройте его в Chrome. Стрелки переключают слайды, пробел запускает видео. В записи повторного запуска MLflow присвоил кандидату версию 4. Метрики совпали с первым опытом.
+
 ДЗ 4 и 5 используют [German Credit, UCI](https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data). Положительный класс — заёмщик с хорошей кредитной историей (код 1). Для воспроизводимости код проверяет SHA-256 исходного файла. Разбиение после перемешивания с seed 42 даёт четыре непересекающиеся части.
 
 | Заявки | Назначение |
@@ -49,7 +53,7 @@ brew install uv prometheus libomp
 
 ## Результаты прогона 23 декабря 2026 года
 
-[Видеоотчёт](evidence/demo.mp4) · [Prometheus до инцидента](evidence/normal.png) · [Ответ API при инциденте](evidence/incident-alerts.json) · [Состояния задач Airflow](evidence/airflow.json)
+[Презентация PowerPoint](evidence/MLOps.pptx) · [Презентация для браузера](evidence/MLOps.html) · [Короткое видео](evidence/demo.mp4) · [Prometheus до инцидента](evidence/normal.png) · [Ответ API при инциденте](evidence/incident-alerts.json) · [Состояния задач Airflow](evidence/airflow.json)
 
 | Проверка на 200 заявках | Норма | Инцидент |
 |---|---:|---:|
