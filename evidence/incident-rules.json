@@ -1,0 +1,87 @@
+[
+  {
+    "state": "firing",
+    "name": "CreditF1Low",
+    "query": "credit_f1 < 0.75",
+    "duration": 6,
+    "keepFiringFor": 0,
+    "labels": {
+      "severity": "critical"
+    },
+    "annotations": {
+      "summary": "F1 = {{ $value | printf \"%.4f\" }} below 0.75"
+    },
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "CreditF1Low",
+          "instance": "127.0.0.1:5055",
+          "job": "credit",
+          "severity": "critical"
+        },
+        "annotations": {
+          "summary": "F1 = 0.7315 below 0.75"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-23T07:18:29.846793236Z",
+        "value": "7.315175097276264e-01"
+      }
+    ],
+    "health": "ok",
+    "evaluationTime": 0.008292584,
+    "lastEvaluation": "2026-12-23T12:18:35.870093+05:00",
+    "type": "alerting"
+  },
+  {
+    "state": "firing",
+    "name": "CreditAgeDrift",
+    "query": "credit_age_drift == 1",
+    "duration": 6,
+    "keepFiringFor": 0,
+    "labels": {},
+    "annotations": {},
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "CreditAgeDrift",
+          "instance": "127.0.0.1:5055",
+          "job": "credit"
+        },
+        "annotations": {},
+        "state": "firing",
+        "activeAt": "2026-12-23T07:18:29.846793236Z",
+        "value": "1e+00"
+      }
+    ],
+    "health": "ok",
+    "evaluationTime": 0.000369625,
+    "lastEvaluation": "2026-12-23T12:18:35.878412+05:00",
+    "type": "alerting"
+  },
+  {
+    "state": "firing",
+    "name": "CreditFairnessGap",
+    "query": "credit_fairness_failed == 1",
+    "duration": 6,
+    "keepFiringFor": 0,
+    "labels": {},
+    "annotations": {},
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "CreditFairnessGap",
+          "instance": "127.0.0.1:5055",
+          "job": "credit"
+        },
+        "annotations": {},
+        "state": "firing",
+        "activeAt": "2026-12-23T07:18:29.846793236Z",
+        "value": "1e+00"
+      }
+    ],
+    "health": "ok",
+    "evaluationTime": 0.000145916,
+    "lastEvaluation": "2026-12-23T12:18:35.878791+05:00",
+    "type": "alerting"
+  }
+]

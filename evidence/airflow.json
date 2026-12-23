@@ -1,0 +1,62 @@
+[
+  {
+    "run_id": "manual__2026-12-23T07:18:05+00:00",
+    "task_id": "monitor",
+    "state": "skipped",
+    "duration": null
+  },
+  {
+    "run_id": "manual__2026-12-23T07:18:05+00:00",
+    "task_id": "train",
+    "state": "skipped",
+    "duration": 0.0
+  },
+  {
+    "run_id": "manual__2026-12-23T07:18:05+00:00",
+    "task_id": "staging",
+    "state": "skipped",
+    "duration": 0.0
+  },
+  {
+    "run_id": "manual__2026-12-23T07:18:05+00:00",
+    "task_id": "replay",
+    "state": "skipped",
+    "duration": 0.0
+  },
+  {
+    "run_id": "manual__2026-12-23T07:18:05+00:00",
+    "task_id": "analyze",
+    "state": "skipped",
+    "duration": 0.0
+  },
+  {
+    "run_id": "manual__2026-12-23T07:20:14+00:00",
+    "task_id": "monitor",
+    "state": "success",
+    "duration": null
+  },
+  {
+    "run_id": "manual__2026-12-23T07:20:14+00:00",
+    "task_id": "train",
+    "state": "success",
+    "duration": null
+  },
+  {
+    "run_id": "manual__2026-12-23T07:20:14+00:00",
+    "task_id": "staging",
+    "state": "success",
+    "duration": null
+  },
+  {
+    "run_id": "manual__2026-12-23T07:20:14+00:00",
+    "task_id": "replay",
+    "state": "success",
+    "duration": null
+  },
+  {
+    "run_id": "manual__2026-12-23T07:20:14+00:00",
+    "task_id": "analyze",
+    "state": "success",
+    "duration": null
+  }
+]

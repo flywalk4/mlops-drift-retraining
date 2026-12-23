@@ -20,7 +20,7 @@ def train():
     ref, recent, extra, _ = data()
     frame = pd.concat([ref,recent,extra],ignore_index=True)[FEATURES+['good']]
     exp = ClassificationExperiment()
-    exp.setup(data=frame,target='good',session_id=42,fold=3,n_jobs=1,
+    exp.setup(data=frame,target='good',session_id=42,normalize=True,fold=3,n_jobs=1,
               log_experiment=True,experiment_name='credit_cv',verbose=False,html=False)
     best = exp.compare_models(include=['lr','rf','et','gbc'],sort='F1',errors='raise',verbose=False)
     board = exp.pull()
@@ -29,6 +29,9 @@ def train():
         raise ValueError(board)
     final = exp.finalize_model(best)
     fitted,_ = exp.save_model(final,str(S/'best_model'),verbose=False)
+    # Close PyCaret's session before starting the release run.
+    while mlflow.active_run():
+        mlflow.end_run()
     mlflow.set_experiment('credit_release')
     with mlflow.start_run(run_name='candidate') as r:
         mlflow.log_params({k:str(v) for k,v in final.get_params(deep=False).items()})

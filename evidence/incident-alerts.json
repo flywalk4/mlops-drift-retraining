@@ -1,0 +1,40 @@
+{
+  "alerts": [
+    {
+      "labels": {
+        "alertname": "CreditF1Low",
+        "instance": "127.0.0.1:5055",
+        "job": "credit",
+        "severity": "critical"
+      },
+      "annotations": {
+        "summary": "F1 = 0.7315 below 0.75"
+      },
+      "state": "firing",
+      "activeAt": "2026-12-23T07:18:29.846793236Z",
+      "value": "7.315175097276264e-01"
+    },
+    {
+      "labels": {
+        "alertname": "CreditAgeDrift",
+        "instance": "127.0.0.1:5055",
+        "job": "credit"
+      },
+      "annotations": {},
+      "state": "firing",
+      "activeAt": "2026-12-23T07:18:29.846793236Z",
+      "value": "1e+00"
+    },
+    {
+      "labels": {
+        "alertname": "CreditFairnessGap",
+        "instance": "127.0.0.1:5055",
+        "job": "credit"
+      },
+      "annotations": {},
+      "state": "firing",
+      "activeAt": "2026-12-23T07:18:29.846793236Z",
+      "value": "1e+00"
+    }
+  ]
+}

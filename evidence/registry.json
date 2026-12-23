@@ -1,0 +1,14 @@
+[
+  {
+    "name": "GermanCredit",
+    "version": 1,
+    "current_stage": "Production",
+    "run_id": "be50d82f08bb4bc5acdc136eca596116"
+  },
+  {
+    "name": "GermanCredit",
+    "version": 2,
+    "current_stage": "Staging",
+    "run_id": "69741bc0959b43ed8d625184cc39f926"
+  }
+]
